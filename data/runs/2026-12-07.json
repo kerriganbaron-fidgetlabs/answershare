@@ -1,0 +1,5227 @@
+{
+  "runId": "2026-12-07",
+  "corpusVersion": "2026-08-09.1",
+  "probeVersion": 1,
+  "vantage": "gha-ubuntu",
+  "startedAt": "2026-12-07T13:30:45.975Z",
+  "finishedAt": "2026-12-07T13:31:52.303Z",
+  "engines": [
+    {
+      "id": "perplexity-sonar",
+      "label": "Perplexity",
+      "model": "sonar",
+      "surface": "Perplexity's Sonar API. This is the same retrieval-and-answer pipeline behind Perplexity's consumer answers, queried programmatically. It is not a scrape of the consumer web interface."
+    }
+  ],
+  "observations": [
+    {
+      "queryId": "aeo-best-overall",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:48.785Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://birdeye.com/blog/best-ai-search-visibility-tools/",
+          "domain": "birdeye.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.clearscope.io/blog/top-tools-for-monitoring-brand-mentions-in-chatgpt-and-perplexity",
+          "domain": "clearscope.io",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.seomonitor.com/learning-hub/best-ai-visibility-tracking-tools",
+          "domain": "seomonitor.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://solcrys.com/best-tools-to-track-brand-visibility-in-chatgpt/",
+          "domain": "solcrys.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://businesscloud.co.uk/news/the-best-rated-ai-visibility-tools-of-2026-according-to-users/",
+          "domain": "businesscloud.co.uk",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.flint.com/articles/best-ai-visibility-tracking-tools",
+          "domain": "flint.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://amplitude.com/compare/best-ai-visibility-tools",
+          "domain": "amplitude.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.floridatoday.com/press-release/story/194836/magister-marketing-launches-ai-visibility-tracking-for-chatgpt-claude-gemini-and-perplexity/",
+          "domain": "floridatoday.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/ai-search-presence",
+          "domain": "blog.hubspot.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://wp101.com/top-ai-visibility-tools-to-track-your-brand-mentions/",
+          "domain": "wp101.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-cheapest",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:48.834Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://ahrefs.com/blog/ai-rank-tracking/",
+          "domain": "ahrefs.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.citegraph.app/guides/track-ai-mentions",
+          "domain": "citegraph.app",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://vizibleai.com/en/blog/ai-visibility-tracking-tools-under-50-euros",
+          "domain": "vizibleai.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://wrkngdigital.com/post/6-ways-to-track-whether-ai-assistants-mention-your-brand-without-buying-a-monitoring-tool",
+          "domain": "wrkngdigital.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.envoyra.com/publications/ai-visibility-monitoring-cost-2026",
+          "domain": "envoyra.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.itgrows.ai/business/blog/geo-tools-compared",
+          "domain": "itgrows.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://affine.pro/blog/best-ai-visibility-tools",
+          "domain": "affine.pro",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://heuriso.com/en/blog/ai-visibility-tools",
+          "domain": "heuriso.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.20minutemarketing.co/blog/top-ai-visibility-tools-small-business",
+          "domain": "20minutemarketing.co",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://kite.ai/blog/best-ai-visibility-tools-for-small-teams",
+          "domain": "kite.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-for-agencies",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:52.592Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://fpgrowth.io/signals/ai-visibility-tools/ai-search-tools-for-agencies",
+          "domain": "fpgrowth.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.get3rd.com/articles/best-ai-visibility-platforms-for-agencies",
+          "domain": "get3rd.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.dageno.ai/blog/best-geo-tools-for-marketing-agencies-multiple-clients",
+          "domain": "dageno.ai",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://zerply.ai/resources/blog/ai-visibility-platforms-for-marketing-agencies",
+          "domain": "zerply.ai",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.useomnia.com/blog/best-ai-visibility-tools-for-agencies",
+          "domain": "useomnia.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://chatfeatured.com/blog/ai-search-visibility-platforms-agencies-comparison",
+          "domain": "chatfeatured.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.withgauge.com/resources/top-ai-visibility-tools-for-marketing-agencies-in-2026/",
+          "domain": "withgauge.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://superframeworks.com/articles/best-ai-search-visibility-tools-agencies",
+          "domain": "superframeworks.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.tryprofound.com/blog/best-ai-visibility-tools-for-marketing-agencies",
+          "domain": "tryprofound.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aeovision.ai/articles/best-ai-visibility-tools-for-marketing-agencies-2026/",
+          "domain": "aeovision.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-profound-alternatives",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:50.122Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://cloro.dev/blog/profound-alternatives-ai-brand-monitoring/",
+          "domain": "cloro.dev",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.rankspot.ai/blog/profound-alternatives",
+          "domain": "rankspot.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://visible.seranking.com/blog/profound-alternatives/",
+          "domain": "visible.seranking.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.withgauge.com/resources/best-profound-alternatives/",
+          "domain": "withgauge.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://writesonic.com/blog/profound-alternatives",
+          "domain": "writesonic.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.sitepoint.com/best-profound-ai-alternatives/",
+          "domain": "sitepoint.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seranking.com/blog/profound-alternatives/",
+          "domain": "seranking.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://siftly.ai/blog/6-best-profound-alternatives-for-ai-brand-visibility-in-2026",
+          "domain": "siftly.ai",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/profound-alternatives",
+          "domain": "blog.hubspot.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://visby.ai/blogs/best-profound-alternatives",
+          "domain": "visby.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-measure-citations",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:52.810Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://seohandbook.co.uk/ai-search/ai-visibility-measurement/",
+          "domain": "seohandbook.co.uk",
+          "position": 1,
+          "inAnswer": false
+        },
+        {
+          "url": "https://supermetrics.com/blog/measure-ai-search-visibility",
+          "domain": "supermetrics.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/ai-citation-tracking",
+          "domain": "blog.hubspot.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.toprankmarketing.com/blog/measuring-ai-visibility/",
+          "domain": "toprankmarketing.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://simonkingsnorth.com/how-to-track-ai-search-visibility/",
+          "domain": "simonkingsnorth.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.searchenginejournal.com/your-brand-is-being-cited-by-ai-heres-how-to-measure-it/558149/",
+          "domain": "searchenginejournal.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.sharpquest.com/blog/posts/2026/november/how-to-track-ai-search-visibility/",
+          "domain": "sharpquest.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://otterly.ai/blog/how-to-track-ai-search-engine-citations-sources/",
+          "domain": "otterly.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/ai-citations-overview",
+          "domain": "learn.microsoft.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://searchengineland.com/guide/how-to-build-an-ai-visibility-dashboard",
+          "domain": "searchengineland.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-vs-seo-tools",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:52.530Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://blog.hubspot.com/marketing/answer-engine-optimization-tools",
+          "domain": "blog.hubspot.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.get3rd.com/articles/seo-tool-vs-ai-visibility-platform",
+          "domain": "get3rd.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.business.com/categories/best-ai-visibility/",
+          "domain": "business.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.searchable.com/blog/best-aeo-tools",
+          "domain": "searchable.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.quattr.com/blog/answer-engine-optimization-tools",
+          "domain": "quattr.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.tryprofound.com/blog/best-ai-visibility-tools-for-marketing-agencies",
+          "domain": "tryprofound.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://developios.com/blog/best-geo-aeo-tools",
+          "domain": "developios.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/aeo-audit-tools",
+          "domain": "blog.hubspot.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.frictionai.co/blog/best-ai-visibility-tools-compared-2026",
+          "domain": "frictionai.co",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.searchinfluence.com/blog/traditional-seo-platforms-ai-tracking-features/",
+          "domain": "searchinfluence.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-enterprise",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:53.403Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://getomnipresence.com/learn/best-enterprise-ai-visibility-platforms",
+          "domain": "getomnipresence.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://auditalto.com/best/best-ai-search-visibility-optimization-tools-compliance/",
+          "domain": "auditalto.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.outrightsystems.org/blog/best-llm-visibility-tools/",
+          "domain": "outrightsystems.org",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aimarketingconsensusindex.com/ai-visibility-llm-monitoring/enterprise-companies",
+          "domain": "aimarketingconsensusindex.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.searchinfluence.com/blog/enterprise-ai-seo-platform-comparison-2026/",
+          "domain": "searchinfluence.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pixis.ai/blog/best-ai-visibility-platforms-in-2026-a-detailed-comparison-for-marketing-teams/",
+          "domain": "pixis.ai",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.withgauge.com/resources/best-ai-visibility-tools/",
+          "domain": "withgauge.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.get3rd.com/articles/enterprise-ai-visibility-platform-guide",
+          "domain": "get3rd.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.botric.ai/blog/best-enterprise-geo-tools",
+          "domain": "botric.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dailyemerald.com/187179/promotedposts/4-best-ai-search-visibility-tools-in-2026-tested-and-compared",
+          "domain": "dailyemerald.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-get-cited-chatgpt",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:55.271Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://help-lb.openai.com/en/articles/12627856-publishers-and-developers-faq",
+          "domain": "help-lb.openai.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://promptwatch.com/blog/chatgpt-seo",
+          "domain": "promptwatch.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://getrevised.com/knowledge/ai-and-geo/how-to-get-cited-by-chatgpt",
+          "domain": "getrevised.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.cite42.dev/blog/how-to-get-cited-by-chatgpt",
+          "domain": "cite42.dev",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.searchable.com/blog/how-to-get-cited-by-chatgpt",
+          "domain": "searchable.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://superbrick.studio/journal/how-to-get-cited-by-chatgpt",
+          "domain": "superbrick.studio",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.meetgeo.ai/blog/how-to-get-cited-by-chatgpt-2026",
+          "domain": "meetgeo.ai",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://pooyagolchian.com/blog/how-to-get-cited-by-chatgpt-2026/",
+          "domain": "pooyagolchian.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.frac.tl/chatgpt-visibility/",
+          "domain": "frac.tl",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.sharpquest.com/blog/posts/2026/november/how-to-get-cited-by-chatgpt-gemini-perplexity/",
+          "domain": "sharpquest.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-get-cited-perplexity",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:55.879Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.searchable.com/blog/perplexity-optimization",
+          "domain": "searchable.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gracker.ai/questions/how-do-i-get-cited-by-perplexity",
+          "domain": "gracker.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://apiserpent.com/blog/how-to-get-cited-by-perplexity",
+          "domain": "apiserpent.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aeograder.org/blog/get-cited-by-perplexity",
+          "domain": "aeograder.org",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://schemaengineai.com/blog/how-to-get-cited-by-perplexity/",
+          "domain": "schemaengineai.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.wix.com/studio/ai-search-lab/how-to-rank-in-perplexity",
+          "domain": "wix.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.pierview.ai/guides/how-to-get-cited-by-perplexity",
+          "domain": "pierview.ai",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://marketing-skills.com/learn/perplexity-seo",
+          "domain": "marketing-skills.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.gettraffic.ai/blog/optimize-content-for-perplexity/",
+          "domain": "gettraffic.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.tryhikoo.com/en/blog/guides/how-to-get-cited-by-perplexity-2026/",
+          "domain": "tryhikoo.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-llms-txt-worth-it",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:55.533Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://searchengineland.com/guide/llms-txt",
+          "domain": "searchengineland.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ahrefs.com/blog/llmstxt-study/",
+          "domain": "ahrefs.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ipullrank.com/ai-search-manual/llms-txt",
+          "domain": "ipullrank.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.optimizely.com/field-notes/articles/does-llms-txt-work",
+          "domain": "optimizely.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seohandbook.co.uk/ai-search/llms-txt/",
+          "domain": "seohandbook.co.uk",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.contentful.com/blog/llms-txt-search-visibility/",
+          "domain": "contentful.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://falconer.com/guides/add-llms-txt-to-product-docs/",
+          "domain": "falconer.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.igbaffiliate.com/en/articles/seo/llmstext-for-affiliates-worth-the-effort-or-just-a-myth/",
+          "domain": "igbaffiliate.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://wp-rocket.me/blog/llms-txt-wordpress/",
+          "domain": "wp-rocket.me",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://pixis.ai/blog/does-llms-txt-help-ai-citations-what-the-evidence-actually-shows/",
+          "domain": "pixis.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-track-competitors",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:00.317Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://rankry.ai/features/competitors/",
+          "domain": "rankry.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.aisinsights.com/resources/guides/ai-competitor-analysis",
+          "domain": "aisinsights.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.promptscout.app/guides/how-to-see-if-competitors-appear-more-often-in-ai-answers",
+          "domain": "promptscout.app",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://fr.semrush.com/solutions/ai-brand-recommendation-tracking/",
+          "domain": "fr.semrush.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://atlasforai.com/features/competitor-tracking/",
+          "domain": "atlasforai.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://luciqo.ai/blog/how-to-track-ai-recommendation-share-and-competitors-that-assistants-suggest-instead-of-yo",
+          "domain": "luciqo.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.surva.ai/products/ai-visibility",
+          "domain": "surva.ai",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.surva.ai/products/competitor-intelligence",
+          "domain": "surva.ai",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://leadrescue.app/resources/blog/how-to-track-which-competitors-ai-engines-recommend",
+          "domain": "leadrescue.app",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://help.siteimprove.com/support/solutions/articles/80001228521-understanding-your-ai-visibility-score",
+          "domain": "help.siteimprove.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-pricing-comparison",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:57.800Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.semrush.com/pricing/ai/",
+          "domain": "semrush.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ismybrandinai.com/best-ai-search-visibility-tools",
+          "domain": "ismybrandinai.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aimarketer.com/blog/ai-search-visibility-tool-pricing",
+          "domain": "aimarketer.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.loudface.co/blog/ai-visibility-tool-pricing",
+          "domain": "loudface.co",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://affine.pro/blog/ai-visibility-tools-compared",
+          "domain": "affine.pro",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://fimo.ai/blog/best-ai-visibility-tools",
+          "domain": "fimo.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.gtm8020.com/blog/ai-visibility-tool-pricing",
+          "domain": "gtm8020.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://cuescout.com/blog/best-ai-search-visibility-tools",
+          "domain": "cuescout.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.audienceintent.ai/insights/how-much-does-ai-search-visibility-cost",
+          "domain": "audienceintent.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://affine.pro/blog/best-ai-visibility-tools",
+          "domain": "affine.pro",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-free-checker",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:30:57.672Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://ahrefs.com/ai-visibility-checker",
+          "domain": "ahrefs.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.fetchhive.com/free-tools/ai-visibility-checker",
+          "domain": "fetchhive.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://getreport.app/tools/does-ai-mention-my-brand",
+          "domain": "getreport.app",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://llmpulse.ai/brand-mention-checker",
+          "domain": "llmpulse.ai",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://answersocrates.com/llm-brand-tracker",
+          "domain": "answersocrates.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.lightsite.ai/ai-search-visibility-test",
+          "domain": "lightsite.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.seomonitor.com/learning-hub/best-ai-visibility-tracking-tools",
+          "domain": "seomonitor.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.outrank.so/ai-visibility-checker",
+          "domain": "outrank.so",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kite.ai/use-cases/ai-visibility-tracking",
+          "domain": "kite.ai",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://mentionable.ai/en/free-tools",
+          "domain": "mentionable.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-ecommerce",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:01.031Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://nuwtonic.com/blog/ai-search-visibility-tool-for-ecommerce-brands",
+          "domain": "nuwtonic.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.yotpo.com/blog/best-ai-visibility-tools/",
+          "domain": "yotpo.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://maestra.io/blog/comparisons/best-ai-visibility-tracking-tools-ecommerce",
+          "domain": "maestra.io",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://siftly.ai/blog/8-best-ai-visibility-tools-for-ecommerce-in-2026",
+          "domain": "siftly.ai",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://orchly.ai/blog/best-ai-search-visibility-tools-for-ecommerce/",
+          "domain": "orchly.ai",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://alhena.ai/blog/best-ai-visibility-tools-ecommerce/",
+          "domain": "alhena.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.comergent.ai/blog/best-ai-visibility-tools-ecommerce/",
+          "domain": "comergent.ai",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.andromed.ai/blog/best-ai-visibility-tools",
+          "domain": "andromed.ai",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://brandlight.ai/blog/best-ai-visibility-tools-for-ecommerce",
+          "domain": "brandlight.ai",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://triggerbee.com/blog/best-answer-engine-optimization-tools",
+          "domain": "triggerbee.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "aeo-b2b-saas",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:00.387Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.get3rd.com/articles/best-ai-visibility-platform-b2b-saas",
+          "domain": "get3rd.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.itserva.com/blog/best-ai-visibility-monitoring-tools-for-saas/",
+          "domain": "itserva.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.saas-hackers.com/blog/best-ai-visibility-tools",
+          "domain": "saas-hackers.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://growthtribune.com/best-ai-visibility-tools-for-b2b-saas/",
+          "domain": "growthtribune.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://securityboulevard.com/2026/08/the-best-ai-visibility-tools-in-2026-what-each-one-actually-measures/",
+          "domain": "securityboulevard.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gracker.ai/blog/best-ai-visibility-tools-b2b-saas",
+          "domain": "gracker.ai",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kollavo.com/blog/best-ai-visibility-tool-for-b2b-saas",
+          "domain": "kollavo.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://getintel.ai/blog/ai-visibility-tools-for-b-2-b-saas-companies/",
+          "domain": "getintel.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://orchly.ai/blog/best-ai-search-visibility-tools-for-saas/",
+          "domain": "orchly.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://tryprefer.com/best/ai-visibility-tools-for-b2b-saas/",
+          "domain": "tryprefer.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-best-overall",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:00.611Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.gtm8020.com/blog/best-organic-growth-platforms",
+          "domain": "gtm8020.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.newstandard.digital/blog/best-seo-tools",
+          "domain": "newstandard.digital",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.smarterranking.com/software/best-all-in-one-seo-platforms-2026/",
+          "domain": "smarterranking.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://juliangoldie.com/best-all-in-one-seo-tools/",
+          "domain": "juliangoldie.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://comparebestai.com/articles/all-in-one-seo-tool",
+          "domain": "comparebestai.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://semstage.com/seo-tools/best-seo-tools/",
+          "domain": "semstage.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://targetinternet.com/resources/seo-tools-comparison-raven-seomoz-buzzstream",
+          "domain": "targetinternet.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://searchatlas.com/blog/seo-tools/",
+          "domain": "searchatlas.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://searchatlas.com/compare-seo-tools/all-in-one-platforms/",
+          "domain": "searchatlas.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://vettedthis.com/software/marketing/seo-tools/top-10-best-all-in-one-seo-tools/",
+          "domain": "vettedthis.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-semrush-vs-ahrefs",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:03.734Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.aimadefor.com/blog/semrush-vs-ahrefs-small-teams/",
+          "domain": "aimadefor.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.semrush.com/blog/semrush-vs-ahrefs/",
+          "domain": "semrush.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.g2.com/compare/ahrefs-vs-semrush",
+          "domain": "g2.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://rankfly.ai/blog/semrush-vs-ahrefs",
+          "domain": "rankfly.ai",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://startupowl.com/compare/ahrefs-vs-semrush",
+          "domain": "startupowl.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.stylefactoryproductions.com/blog/ahrefs-vs-semrush",
+          "domain": "stylefactoryproductions.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://saascheck.io/reviews/ahrefs-vs-semrush",
+          "domain": "saascheck.io",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.penguinsights.io/blog/semrush-vs-ahrefs",
+          "domain": "penguinsights.io",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://the64th.com/semrush-vs-ahrefs/",
+          "domain": "the64th.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://benjaminpreston.com/semrush-vs-ahrefs-2026/",
+          "domain": "benjaminpreston.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-cheapest",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:02.766Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://aiseoroundtable.com/affordable-seo-tools/",
+          "domain": "aiseoroundtable.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://clarorank.com/cheapest-seo-tools/",
+          "domain": "clarorank.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://serpstracker.com/blog/cheapest-seo-tools",
+          "domain": "serpstracker.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seovision.io/blog/cheapest-seo-tools",
+          "domain": "seovision.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://appterly.com/blog/best-cheap-seo-tools/",
+          "domain": "appterly.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://crawlraven.com/answers/cheapest-seo-tool-that-actually-works",
+          "domain": "crawlraven.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://zutrix.com/guides/cheap-seo-tools",
+          "domain": "zutrix.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://contextbolt.com/blog/cheap-seo-tools/",
+          "domain": "contextbolt.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://keenverdict.com/best/best-seo-tools",
+          "domain": "keenverdict.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://cited.so/blog/best-seo-tool-under-100",
+          "domain": "cited.so",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-for-agencies",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:02.916Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.zdnet.com/article/best-seo-reporting-software/",
+          "domain": "zdnet.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://clientvenue.com/seo-reporting-software-for-clients/",
+          "domain": "clientvenue.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://agencyanalytics.com/blog/seo-reporting-tools-for-agencies",
+          "domain": "agencyanalytics.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://agencyanalytics.com/blog/enterprise-seo-reporting-software",
+          "domain": "agencyanalytics.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://toolnimba.com/blog/best-seo-reporting-tools-for-client-facing-agencies/",
+          "domain": "toolnimba.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://teamupdraft.com/blog/best-seo-tools-for-agencies/",
+          "domain": "teamupdraft.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://nathanojaokomo.com/blog/best-seo-reporting-tools",
+          "domain": "nathanojaokomo.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://rankauthority.com/which-seo-platform-is-the-best-for-agencies/",
+          "domain": "rankauthority.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://databox.com/best-agency-reporting-software",
+          "domain": "databox.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://getzendo.io/blog/best-seo-client-management-software-tools-for-agencies/",
+          "domain": "getzendo.io",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-technical-audit",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:05.270Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://zapier.com/blog/best-seo-audit-tools/",
+          "domain": "zapier.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://saascritique.com/best/technical-seo-audit-tools-for-websites/",
+          "domain": "saascritique.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thestackreviewer.com/posts/best-technical-seo-audit-tools/",
+          "domain": "thestackreviewer.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.smarterranking.com/software/best-technical-seo-audit-tools-2026/",
+          "domain": "smarterranking.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://innovativeseo.in/top-3-technical-seo-audit-tools-screaming-frog-vs-sitebulb-vs-ahrefs-site-audit/",
+          "domain": "innovativeseo.in",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://pyrabuilds.ai/blog/best-technical-seo-audit-tools-2026/",
+          "domain": "pyrabuilds.ai",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.vezadigital.com/post/top-website-audit-tools-for-seo",
+          "domain": "vezadigital.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://agencyanalytics.com/blog/technical-seo-site-audit",
+          "domain": "agencyanalytics.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://blog.hubspot.com/website/website-auditing-tools",
+          "domain": "blog.hubspot.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://rankai.ai/blog/technical-seo-audit-tools-and-services",
+          "domain": "rankai.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-rank-tracking",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:05.092Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.smarterranking.com/software/best-rank-tracking-tools-2026/",
+          "domain": "smarterranking.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://geekflare.com/guides/best-rank-tracking-software/",
+          "domain": "geekflare.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://scalegrowth.digital/resources/best-rank-tracking-tools/",
+          "domain": "scalegrowth.digital",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://zapier.com/blog/best-rank-tracker/",
+          "domain": "zapier.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://proranktracker.com/blog/accurate-rank-tracker/",
+          "domain": "proranktracker.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://embed.screenapp.io/blog/best-rank-tracker-tools",
+          "domain": "embed.screenapp.io",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://nextgrowth.ai/best-seo-rank-tracking-softwares/",
+          "domain": "nextgrowth.ai",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://appterly.com/rank-tracking/",
+          "domain": "appterly.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://distribb.io/blog/seo-rank-tracker",
+          "domain": "distribb.io",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.hook-digital.co.uk/post/best-rank-tracking-tools",
+          "domain": "hook-digital.co.uk",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-free-tools",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:07.897Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.searchenginejournal.com/top-free-seo-tools/302553/",
+          "domain": "searchenginejournal.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://zplatform.ai/best-ai-tools/free-seo-tools/",
+          "domain": "zplatform.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://surerank.com/free-seo-tools-worth-using/",
+          "domain": "surerank.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.g2.com/best-free-seo-tools",
+          "domain": "learn.g2.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aioseo.com/best-free-seo-tools/",
+          "domain": "aioseo.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://searchenginewatch.com/best-free-seo-tools/",
+          "domain": "searchenginewatch.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/seo-analysis-tools",
+          "domain": "blog.hubspot.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://pearllemon.com/top-free-seo-tools-that-actually-work/",
+          "domain": "pearllemon.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://keyword-hero.com/blog/the-100-best-free-seo-tools",
+          "domain": "keyword-hero.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dashthis.com/blog/free-seo-tools-2020/",
+          "domain": "dashthis.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "seo-content-optimization",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:06.443Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://mikaelbites.com/surfer-seo-vs-clearscope-vs-frase-2026",
+          "domain": "mikaelbites.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://newsdigestai.com/ai-tools/compare/surfer-seo-vs-clearscope-vs-frase-vs-semrush-content-toolkit",
+          "domain": "newsdigestai.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aipicksy.com/compare/ai-seo-content-optimization-tools",
+          "domain": "aipicksy.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dev.to/zny10289/best-seo-content-optimization-tools-in-2026-fraseio-vs-surfer-seo-vs-clearscope-we-tested-all-4nca",
+          "domain": "dev.to",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aitoolrush.com/compare/surfer-vs-clearscope-vs-frase",
+          "domain": "aitoolrush.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://appterly.com/content-optimization/",
+          "domain": "appterly.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.ai-agent-brief.com/industry/marketing/surfer-vs-clearscope-vs-frase/",
+          "domain": "ai-agent-brief.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aimarketingconsensusindex.com/ai-seo-content-optimization/ai-content-optimization-tools",
+          "domain": "aimarketingconsensusindex.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://theairankings.com/best-ai-for-seo/",
+          "domain": "theairankings.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://innovativeseo.in/top-3-content-optimization-tools-for-seo-surfer-seo-vs-clearscope-vs-frase/",
+          "domain": "innovativeseo.in",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "seo-local",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:07.706Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://news.ssbcrack.com/best-local-seo-tools-for-multilocation-businesses/",
+          "domain": "news.ssbcrack.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://auralocal.com/blog/local-seo-tools-multi-location",
+          "domain": "auralocal.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gbppromote.com/best-local-seo-tools-for-multi-location-businesses/",
+          "domain": "gbppromote.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://birdeye.com/blog/best-local-seo-tools/",
+          "domain": "birdeye.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://digitalmarketingtools.ai/seo/best-local-seo-tools/",
+          "domain": "digitalmarketingtools.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://unifiedplatforms.com/blogs/aeo/best-local-seo-tools/",
+          "domain": "unifiedplatforms.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://hackernoon.com/10-of-the-best-local-seo-tools-for-multi-location-agencies-in-2026",
+          "domain": "hackernoon.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://searchengineland.com/guide/local-seo-tools",
+          "domain": "searchengineland.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://appterly.com/blog/best-local-seo-tools-for-multi-location-businesses/",
+          "domain": "appterly.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.seoclarity.net/blog/best-local-seo-tools",
+          "domain": "seoclarity.net",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-ai-mode-impact",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:08.306Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://pagelens.ai/best/ai-overview-trackers",
+          "domain": "pagelens.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://alexandrya.ai/en/blog/google-ai-overviews-tracking-tools",
+          "domain": "alexandrya.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.searchable.com/blog/best-ai-mode-tracking-tools",
+          "domain": "searchable.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.seomonitor.com/learning-hub/best-ai-visibility-tracking-tools",
+          "domain": "seomonitor.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://visby.ai/blogs/best-ai-overview-ai-mode-trackers",
+          "domain": "visby.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.elmohq.com/ai-visibility-tools/features/google-ai-overviews",
+          "domain": "elmohq.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.searchable.com/blog/best-ai-overview-tracking-tools",
+          "domain": "searchable.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.findrix.ai/blog/10-best-ai-overview-trackers",
+          "domain": "findrix.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ahrefs.com/ai-visibility-checker",
+          "domain": "ahrefs.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://visible.seranking.com/blog/best-ai-visibility-tools/",
+          "domain": "visible.seranking.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-small-business",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:09.063Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.therankagent.com/blog/best-seo-tools-for-small-business",
+          "domain": "therankagent.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://landingi.com/seo/best-tools/",
+          "domain": "landingi.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://blog.hubspot.com/marketing/seo-tools-for-small-business",
+          "domain": "blog.hubspot.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.backlink-tool.org/en/best-seo-tools-for-small-businesses-2026/",
+          "domain": "backlink-tool.org",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.99signals.com/best-seo-tools-small-businesses/",
+          "domain": "99signals.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://trydecoding.com/blog/seo-software-for-small-business/",
+          "domain": "trydecoding.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.selectsoftwarereviews.com/buyer-guide/best-seo-tools-for-small-businesses",
+          "domain": "selectsoftwarereviews.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.llmrelevance.com/learn/best-budget-seo-tools-for-small-business-ranking",
+          "domain": "llmrelevance.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://thestackreviewer.com/posts/best-seo-tools-small-business/",
+          "domain": "thestackreviewer.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://rankite.com/best-seo-tools-for-small-business",
+          "domain": "rankite.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "seo-enterprise",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:10.952Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.conductor.com/academy/best-enterprise-seo-platforms/",
+          "domain": "conductor.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://statlyst.com/best/best-enterprise-seo-platforms",
+          "domain": "statlyst.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://memorable.design/enterprise-seo-platforms/",
+          "domain": "memorable.design",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://enterpriseseocompany.io/enterprise-seo-tools/",
+          "domain": "enterpriseseocompany.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://indexableai.com/blog/enterprise-seo-strategy/best-enterprise-seo-platforms/",
+          "domain": "indexableai.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.saffronedge.com/blog/enterprise-seo-tools/",
+          "domain": "saffronedge.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://topcited.ai/blog/best-enterprise-seo-tools",
+          "domain": "topcited.ai",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pikaseo.com/articles/best-ai-seo-tools-for-enterprises",
+          "domain": "pikaseo.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://terradium.io/blog/best-enterprise-seo-platforms-2026-comparison-guide",
+          "domain": "terradium.io",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.gartner.com/reviews/market/enterprise-seo-platforms",
+          "domain": "gartner.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "seo-backlink-data",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:09.987Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.linkscope.net/best-backlink-checker/",
+          "domain": "linkscope.net",
+          "position": 1,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.linkbuildinghq.com/blog/ahrefs-vs-semrush-vs-moz-best-link-building-tool-for-2026/",
+          "domain": "linkbuildinghq.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aitoolblaze.com/blog/semrush-vs-ahrefs-2026",
+          "domain": "aitoolblaze.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://stackmerit.com/seo-tools/ahrefs-review",
+          "domain": "stackmerit.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://ahrefs.com/big-data",
+          "domain": "ahrefs.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pikaseo.com/comparisons/ahrefs-vs-semrush-vs-moz",
+          "domain": "pikaseo.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://guptadeepak.com/tools/top-5-backlink-analysis-tools/",
+          "domain": "guptadeepak.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://keenverdict.com/best/best-backlink-checker-tools",
+          "domain": "keenverdict.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seomator.com/blog/majestic-seo-alternatives",
+          "domain": "seomator.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://stuartkerrs.com/best-seo-tools-for-backlink-analysis/",
+          "domain": "stuartkerrs.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-keyword-research",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:10.720Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://statlyst.com/best/best-keyword-research-tools",
+          "domain": "statlyst.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.seo.com/tools/keyword-research/",
+          "domain": "seo.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://semstage.com/keyword-research-tools/best-keyword-research-tools/",
+          "domain": "semstage.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seoagencyusa.com/blog/best-keyword-research-tools",
+          "domain": "seoagencyusa.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://appterly.com/keyword-research/",
+          "domain": "appterly.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://toolnimba.com/blog/best-keyword-research-tool-for-seo/",
+          "domain": "toolnimba.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.thebusinessrover.com/blog/keyword-research-tools",
+          "domain": "thebusinessrover.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://devenup.com/blog/10-best-keyword-research-tools-to-use-in-2026",
+          "domain": "devenup.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://drewgarrett.org/blog/seo-tools/best-keyword-research-tools",
+          "domain": "drewgarrett.org",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.thetutorbridge.com/marketing/best-keyword-research-tools",
+          "domain": "thetutorbridge.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "seo-api",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:13.245Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://hasdata.com/blog/best-seo-apis",
+          "domain": "hasdata.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.onsaas.me/blog/best-seo-api",
+          "domain": "onsaas.me",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://anypost.ai/blog/which-seo-platforms-offer-customized-reporting-options",
+          "domain": "anypost.ai",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://sitechecker.pro/public-api/",
+          "domain": "sitechecker.pro",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.coherentmarketinsights.com/blog/marketing-and-advertising/best-seo-apis-se-ranking-semrush-dataforseo-moz-majestic-3799",
+          "domain": "coherentmarketinsights.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://wpbrigade.com/seo-apis/",
+          "domain": "wpbrigade.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.nimbleway.com/blog/top-seo-analysis-apis",
+          "domain": "nimbleway.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://webnus.net/top-seo-apis-for-enterprise-ecommerce-seo/",
+          "domain": "webnus.net",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://storylab.ai/best-seo-data-apis/",
+          "domain": "storylab.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://nordicapis.com/10-search-engine-results-page-serp-apis/",
+          "domain": "nordicapis.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "write-best-overall",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:12.446Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://theairankings.com/best-ai-copywriting-tools/",
+          "domain": "theairankings.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://saascritique.com/best/ai-writing-tools-for-marketing-content/",
+          "domain": "saascritique.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://browsing.ai/best/ai-writing-tools",
+          "domain": "browsing.ai",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.bestmillionstartups.com/best/best-ai-writing-tools-for-marketers-2026",
+          "domain": "bestmillionstartups.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.locitra.com/blog/best-ai-writing-tools-for-content-marketing-2026/",
+          "domain": "locitra.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://dev.to/themoneyplaybooks/best-ai-writing-tools-for-content-marketers-2026-honest-reviews-from-someone-whos-tested-them-all-4l66",
+          "domain": "dev.to",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://ourcodeworld.com/articles/read/4950/best-ai-writing-tools-in-2026-8-picks-for-content-and-brand-teams",
+          "domain": "ourcodeworld.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aboutmartech.com/blog/ai-content-tools/",
+          "domain": "aboutmartech.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://toolnimba.com/blog/best-ai-writing-tools-for-marketing/",
+          "domain": "toolnimba.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dev.to/alexzhangai/best-ai-writing-tools-2026-a-comprehensive-guide-for-marketers-and-founders-216k",
+          "domain": "dev.to",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-jasper-alternatives",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:14.670Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.g2.com/products/jasper-ai/competitors/alternatives",
+          "domain": "g2.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://juma.ai/blog/jasper-alternatives",
+          "domain": "juma.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://noimosai.com/en/blog/6-best-jasper-ai-alternatives-in-2026-tested-ranked-compared",
+          "domain": "noimosai.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.answeriq.com/jasper-ai-alternatives/",
+          "domain": "answeriq.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gethubi.ai/blog/7-jasper-alternatives-worth-trying-in-2026-tested-and-priced",
+          "domain": "gethubi.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.hellyeahai.com/blog/jasper-ai-alternatives",
+          "domain": "hellyeahai.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aiproductivity.ai/alternatives/jasper/",
+          "domain": "aiproductivity.ai",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://maestra.ai/blogs/best-alternatives-to-jasper-ai",
+          "domain": "maestra.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://storychief.io/blog/jasper-alternatives",
+          "domain": "storychief.io",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://dev.to/alexzhangai/7-best-jasper-ai-alternatives-for-ai-writing-in-2026-2m40",
+          "domain": "dev.to",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-long-form",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:13.534Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://alternative.tools/guides/ai-article-generators",
+          "domain": "alternative.tools",
+          "position": 1,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aisotools.com/blog/best-ai-for-writing-blog-posts-2026",
+          "domain": "aisotools.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.locitra.com/blog/best-ai-writing-tools-for-bloggers-2026/",
+          "domain": "locitra.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://appterly.com/blog/best-ai-writing-tools-for-blogging/",
+          "domain": "appterly.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://compareaitools.org/best-ai-writing-tools-for-bloggers/",
+          "domain": "compareaitools.org",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://fluxgrowth.io/best-ai-tool-for-content-writing/",
+          "domain": "fluxgrowth.io",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aiwritingstack.com/blog/best-ai-writing-tools-for-long-form-content/",
+          "domain": "aiwritingstack.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://triedbyhumans.com/best/ai-seo-writing-tools",
+          "domain": "triedbyhumans.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aitopkit.com/articles/best-ai-writing-tools",
+          "domain": "aitopkit.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://techiehub.blog/best-ai-blog-writing-tools/",
+          "domain": "techiehub.blog",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-brand-voice",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:15.786Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://geekintime.com/ai-writing-tools-brand-voice/",
+          "domain": "geekintime.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://martechverdict.com/reviews/best-ai-writing-tools-brand-voice/",
+          "domain": "martechverdict.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/m01",
+          "domain": "citewake.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aitoolreviews.co/articles/best-ai-writing-tools-brand-voice-2026/",
+          "domain": "aitoolreviews.co",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://larven.ai/blogs/best-ai-copywriting-tools",
+          "domain": "larven.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thebenchmarklab.com/best-ai-writing-tools",
+          "domain": "thebenchmarklab.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ourcodeworld.com/articles/read/4950/best-ai-writing-tools-in-2026-8-picks-for-content-and-brand-teams",
+          "domain": "ourcodeworld.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.style3d.ai/blog/what-are-the-best-ai-writing-tools-for-creating-style-variations/",
+          "domain": "style3d.ai",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aiwritingstack.com/compare/best-ai-writers-for-marketing/",
+          "domain": "aiwritingstack.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://mccarygroup.com/best-ai-writing-assistants-brand-voice-2026/",
+          "domain": "mccarygroup.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-detection",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:16.099Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.morningstar.com/news/pr-newswire/20261201ph09886/phrasly-unveils-lite-a-best-in-class-free-ai-humanizer-to-help-students-and-professionals-write-more-naturally",
+          "domain": "morningstar.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://comparebestai.com/articles/which-ai-writing-tool-produces-the-least-ai-sounding-output",
+          "domain": "comparebestai.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ozigi.app/blog/10-free-ai-content-tools-2026",
+          "domain": "ozigi.app",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.guideflow.com/blog/best-ai-writing-assistants",
+          "domain": "guideflow.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.bluehost.com/blog/how-to-make-ai-content-undetectable/",
+          "domain": "bluehost.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://rigorousthemes.com/blog/best-undetectable-ai-writing-tools/",
+          "domain": "rigorousthemes.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.revoyant.com/blog/best-ai-to-human-text-converter",
+          "domain": "revoyant.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aiwritingstack.com/blog/ai-writing-tools-that-pass-ai-detection/",
+          "domain": "aiwritingstack.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.jotform.com/ai/best-ai-humanizer-tools/",
+          "domain": "jotform.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aiseo.ai/blog/best-tools-for-humanizing-ai-content",
+          "domain": "aiseo.ai",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "write-teams",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:16.320Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://easycontent.io/resources/best-ai-content-tools-with-a-human-review-process/",
+          "domain": "easycontent.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thebenchmarklab.com/best-ai-writing-tools",
+          "domain": "thebenchmarklab.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thebenchmarklab.com/best-ai-writing-tools-for-marketing-teams",
+          "domain": "thebenchmarklab.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://blog.aigrowthagent.co/ai-platforms-for-content-teams-ai-content-tool/",
+          "domain": "blog.aigrowthagent.co",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://storychief.io/blog/best-enterprise-ready-editorial-workflow-tools-iRsAQ0NzmNjNSH",
+          "domain": "storychief.io",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://neuwark.com/blog/top-rated-generative-ai-tools-for-enterprise-content-creation",
+          "domain": "neuwark.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/m02",
+          "domain": "citewake.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://monday.com/w/use-cases/content-creation-software",
+          "domain": "monday.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://easycontent.io/",
+          "domain": "easycontent.io",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.airops.com/blog/airops-vs-jasper-vs-writesonic-comparison",
+          "domain": "airops.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "write-seo-integrated",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:17.669Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://tekaihub.com/ai-tools/top-ai-writing-tools-for-content-creation/",
+          "domain": "tekaihub.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://rankite.com/blog/best-ai-writing-tools-for-seo",
+          "domain": "rankite.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thestacc.com/best/ai-content-writing-tools-for-seo/",
+          "domain": "thestacc.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://appterly.com/blog/best-ai-writing-tools-for-seo/",
+          "domain": "appterly.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.guideflow.com/blog/seo-content-writing-software",
+          "domain": "guideflow.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://statlyst.com/best/best-ai-seo-writing-tools",
+          "domain": "statlyst.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://triedbyhumans.com/best/ai-seo-writing-tools",
+          "domain": "triedbyhumans.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://useaitools.me/blog/best-ai-writing-tools-seo-content-2026",
+          "domain": "useaitools.me",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aicomparison.ai/best-ai-writing-tools/",
+          "domain": "aicomparison.ai",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://modernexpert.ai/ai-writing/best-ai-writing-tools-for-seo-uk",
+          "domain": "modernexpert.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-cheapest",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:18.134Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.allable.ai/blog/ai-writing-tools/",
+          "domain": "allable.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://officialairankings.com/rankings/2026-09-07-the-best-ai-marketing-assistants-for-solo-founders-and-owner-operators-scored/",
+          "domain": "officialairankings.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.handpickedai.com/best-ai-writing-tools/",
+          "domain": "handpickedai.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dev.to/themoneyplaybooks/best-ai-writing-tools-for-content-marketers-2026-honest-reviews-from-someone-whos-tested-them-all-4l66",
+          "domain": "dev.to",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://gtm.help/tools/ai-writing-tools-for-marketing",
+          "domain": "gtm.help",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://opencorp.live/best/ai-writing-tools-for-marketers",
+          "domain": "opencorp.live",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://techstackdaily.com/listicle/cheapest-ai-writing-tools-under-20-a-month-2026/",
+          "domain": "techstackdaily.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://toolnimba.com/blog/best-ai-tools-for-content-marketing/",
+          "domain": "toolnimba.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://solopreneurship.eu/reviews/best-ai-writing-tools-solopreneurs/",
+          "domain": "solopreneurship.eu",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://rankite.com/blog/best-copywriting-software",
+          "domain": "rankite.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-vs-chatgpt",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:18.784Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.datacamp.com/blog/best-free-ai-writer",
+          "domain": "datacamp.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://neuralmarketer.com/blog/ai-writing-assistants-dedicated-vs-chatgpt",
+          "domain": "neuralmarketer.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.crazyegg.com/blog/ai-writing-trends/",
+          "domain": "crazyegg.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://multipub.pro/blog/ai-article-writer-vs-chatgpt-what-a-dedicated-tool-adds-and-when-chatgpt-is-enough",
+          "domain": "multipub.pro",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://bookh.io/chatgpt-for-novel-writing/",
+          "domain": "bookh.io",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://solopreneurship.eu/reviews/best-ai-writing-tools-solopreneurs/",
+          "domain": "solopreneurship.eu",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://libril.com/blog/best-ai-writing-comparison",
+          "domain": "libril.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.eyesift.com/blog/chatgpt-for-writing/",
+          "domain": "eyesift.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://arahi.ai/blog/best-ai-writing-tools-2026",
+          "domain": "arahi.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/h19",
+          "domain": "citewake.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "write-ecommerce-copy",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:18.716Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.hypotenuse.ai/tools/product-description-generator",
+          "domain": "hypotenuse.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://adsandassets.com/articles/best-ai-product-description-generators",
+          "domain": "adsandassets.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopaccino.com/blog/ai-tools-every-ecommerce-business-must-use-in-2026",
+          "domain": "shopaccino.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kite.ai/use-cases/product-descriptions",
+          "domain": "kite.ai",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://stack-verdict.com/best-ai-writing-tools-ecommerce-product-descriptions-2026",
+          "domain": "stack-verdict.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://triedbyhumans.com/best/ai-product-description-generators",
+          "domain": "triedbyhumans.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.marketmaze.me/p/ecommerce-ai-copywriting",
+          "domain": "marketmaze.me",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://describely.ai/blog/best-ai-product-description-generator-in-2026-compared-for-ecommerce-teams",
+          "domain": "describely.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://dev.to/jivinsardine/7-best-ai-product-description-generators-in-2026-tested-picks-real-world-reviews-5c83",
+          "domain": "dev.to",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://whattheai.tech/blog/best-ai-product-description-generators",
+          "domain": "whattheai.tech",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-multilingual",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:21.527Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.serplark.com/blog/best-ai-writing-tools-for-multilingual-localization/",
+          "domain": "serplark.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://getwritix.xyz/blog/ai-for-multilingual-content-for-global-businesses-guide",
+          "domain": "getwritix.xyz",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.wonib.com/guides/best-ai-tools-for-multilingual-marketing",
+          "domain": "wonib.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.pairaphrase.com/blog/best-ai-writing-assistant-for-translation",
+          "domain": "pairaphrase.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aiwritersbench.com/best-ai-writing-tools-for-multilingual-sites/",
+          "domain": "aiwritersbench.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://qualixsolutions.com/insights/enterprise-ai-multilingual-content-generation-marketing-platforms/",
+          "domain": "qualixsolutions.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://getdraft.io/blog/best-ai-tools-multilingual-content",
+          "domain": "getdraft.io",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://digitalnomadshq.com.au/blog/best-ai-writing-tools/",
+          "domain": "digitalnomadshq.com.au",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://support.writer.com/articles/2283730218-generating-content-in-different-languages",
+          "domain": "support.writer.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.allaboutai.com/best-ai-tools/writing/multilingual/",
+          "domain": "allaboutai.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-editing",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:20.383Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/h20",
+          "domain": "citewake.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://bestaitoolfor.com/copywriters/editing/",
+          "domain": "bestaitoolfor.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gravitydevops.com/ai-writing-tools-improving-existing-content/",
+          "domain": "gravitydevops.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://albato.com/blog/publications/best-ai-writing-tools",
+          "domain": "albato.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aicomparison.ai/best-ai-copywriting-tools/",
+          "domain": "aicomparison.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://techiexpert.com/best-ai-copywriting-tool/",
+          "domain": "techiexpert.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.sorank.com/blog-geo-seo/best-ai-copywriting-tools",
+          "domain": "sorank.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.rivalflow.com/blog/ai-writing-tools",
+          "domain": "rivalflow.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://supademo.com/blog/ai-copywriting-tools",
+          "domain": "supademo.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+          "domain": "forbes.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-agencies",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:21.803Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://appterly.com/blog/best-ai-writing-tools-for-agencies/",
+          "domain": "appterly.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://goodlisticle.com/blog/ai-writing-tools-for-agencies",
+          "domain": "goodlisticle.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://saascritique.com/best/ai-writing-tools-for-agencies/",
+          "domain": "saascritique.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pickmyapp.github.io/blog/best-ai-writing-tools-marketing-agencies-2026/",
+          "domain": "pickmyapp.github.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/m02",
+          "domain": "citewake.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.ainomam.com/post/ai-writing-assistant-content-agencies-20260816",
+          "domain": "ainomam.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://techstackdaily.com/listicle/top-ai-writing-tools-agencies-managing-multiple-client-brands-2026/",
+          "domain": "techstackdaily.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://orwellix.com/blog/posts/writing-with-ai/best-ai-writing-tool-for-writing-agencies",
+          "domain": "orwellix.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://evatype.com/blog/ai-content-tools-agencies",
+          "domain": "evatype.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aistackguides.com/best/digital-marketing-agency/ai-content-creation",
+          "domain": "aistackguides.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-technical",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:20.930Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://aisotools.com/blog/best-ai-for-writing-technical-documentation-2026",
+          "domain": "aisotools.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://toolpotion.ai/en/top/task/write-technical-documentation",
+          "domain": "toolpotion.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://withstack.dev/best-ai-tools-for-writing-technical-documentation-in-2026/",
+          "domain": "withstack.dev",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.aicentralresources.com/blog/8-best-ai-technical-writing-tools",
+          "domain": "aicentralresources.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.proprofskb.com/blog/ai-for-technical-documentation/",
+          "domain": "proprofskb.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://aisotools.com/best-ai-for-writing-technical-documentation",
+          "domain": "aisotools.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.scopedocs.ai/blog/best-ai-documentation-tools-for-engineering-teams-2026",
+          "domain": "scopedocs.ai",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.gitbook.com/blog/best-software-documentation-tools",
+          "domain": "gitbook.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.stackexpertise.com/ai-tools/best-ai-tools-for-technical-documentation-2026",
+          "domain": "stackexpertise.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://aisotools.com/blog/best-ai-tools-for-technical-writers-2026",
+          "domain": "aisotools.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "write-social",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:22.997Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://triedbyhumans.com/best/ai-social-media-content",
+          "domain": "triedbyhumans.com",
+          "position": 1,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.ritnerdigital.com/blog/chatgpt-claude-gemini-or-grok-which-ai-writes-the-best-linkedin-and-facebook-posts-for-your-business",
+          "domain": "ritnerdigital.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.aiwizard.ai/blog/best-ai-social-media-tools",
+          "domain": "aiwizard.ai",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.socialinsider.io/blog/social-media-ai-tools/",
+          "domain": "socialinsider.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://postprism.app/blog/best-ai-writing-tools-for-social-media",
+          "domain": "postprism.app",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://co.actor/blog/best-ai-tool-writing-linkedin-posts-2026",
+          "domain": "co.actor",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://gethiveai.com/best-ai-tools-for-creating-social-media-posts-2026/",
+          "domain": "gethiveai.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.hootsuite.com/social-media-tools/linkedin-post-generator",
+          "domain": "hootsuite.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://socialbu.com/blog/write-linkedin-posts",
+          "domain": "socialbu.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.vendasta.com/blog/ai-social-media-marketing/",
+          "domain": "vendasta.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-best-overall",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:23.888Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-platforms",
+          "domain": "prismic.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.cosmicjs.com/blog/best-headless-cms-2026",
+          "domain": "cosmicjs.com",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.dxpscorecard.com/editorials/best-headless-cms-for-developer-experience",
+          "domain": "dxpscorecard.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.luckymedia.dev/guides/best-headless-cms",
+          "domain": "luckymedia.dev",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://cybernews.com/website-building/best-headless-cms/",
+          "domain": "cybernews.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://albato.com/blog/publications/best-headless-cms-platforms",
+          "domain": "albato.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-for-marketers",
+          "domain": "prismic.io",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-for-startups",
+          "domain": "prismic.io",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kontent.ai/blog/best-headless-cms-for-enterprise/",
+          "domain": "kontent.ai",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://directus.com/resources/best-headless-cms-in-2026",
+          "domain": "directus.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-enterprise",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:24.501Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://kontent.ai/blog/best-headless-cms-for-enterprise/",
+          "domain": "kontent.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kontent.ai/blog/best-content-management-systems-for-enterprises/",
+          "domain": "kontent.ai",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.europeanbusinessreview.com/best-enterprise-headless-cms-comparisons-2026/",
+          "domain": "europeanbusinessreview.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/best-headless-cms",
+          "domain": "hygraph.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.g2.com/best-headless-cms",
+          "domain": "learn.g2.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.dotcms.com/blog/best-cms-for-large-organizations-with-multiple-brands-and-regions",
+          "domain": "dotcms.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.storyblok.com/mp/the-best-headless-cms-for-enterprise",
+          "domain": "storyblok.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/enterprise-headless-cms",
+          "domain": "hygraph.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.dxpscorecard.com/editorials/best-cms-for-multi-brand-global-marketing",
+          "domain": "dxpscorecard.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.coremedia.com/blog/adobe-experience-manager-alternatives-how-to-choose-the-right-enterprise-cms",
+          "domain": "coremedia.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-for-nextjs",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:24.566Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.cosmicjs.com/blog/best-headless-cms-for-nextjs",
+          "domain": "cosmicjs.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://deploi.ca/sanity/compare/best-headless-cms-for-nextjs",
+          "domain": "deploi.ca",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://focusreactive.com/nextjs-cms/",
+          "domain": "focusreactive.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://vercel.com/i/how-to-choose-headless-cms",
+          "domain": "vercel.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://prismic.io/blog/best-nextjs-headless-cms-platforms",
+          "domain": "prismic.io",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pantheon.io/learning-center/headless/best-cms-nextjs",
+          "domain": "pantheon.io",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/nextjs-cms",
+          "domain": "hygraph.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://naturaily.com/blog/next-js-cms",
+          "domain": "naturaily.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.luckymedia.dev/guides/best-headless-cms-for-nextjs",
+          "domain": "luckymedia.dev",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://dev.to/nextgenfusion/best-headless-cms-for-nextjs-2026-free-paid-compared-2617",
+          "domain": "dev.to",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-contentful-alternatives",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:27.344Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://kontent.ai/blog/contentful-alternative/",
+          "domain": "kontent.ai",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://focusreactive.com/blog/contentful-alternatives/",
+          "domain": "focusreactive.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.capterra.com/p/134266/Contentful/alternatives/",
+          "domain": "capterra.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://prismic.io/blog/best-contentful-alternatives",
+          "domain": "prismic.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/contentful-alternatives",
+          "domain": "hygraph.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pagepro.co/blog/top-headless-cms-alternatives-to-contentful/",
+          "domain": "pagepro.co",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.dxpscorecard.com/editorials/contentful-alternatives",
+          "domain": "dxpscorecard.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://deploi.ca/sanity/compare/contentful-alternatives",
+          "domain": "deploi.ca",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.flowninja.com/blog/contentful-alternatives",
+          "domain": "flowninja.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.thebcms.com/blog/contentful-alternatives-comparison-top-platforms/",
+          "domain": "thebcms.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-pricing",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:26.358Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://luiinteractive.com/insights/how-much-does-a-headless-content-management-system-cost",
+          "domain": "luiinteractive.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.bestheadlesscms.ai/post/headless-cms-pricing-guide-what-youll-actually-pay",
+          "domain": "bestheadlesscms.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://socialanimal.dev/blog/headless-cms-migration-cost-2026-what-enterprises-actually-pay/",
+          "domain": "socialanimal.dev",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://dotfusion.com/blogs/headless-cms-migration-costs-2026-industry-benchmarks",
+          "domain": "dotfusion.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://zeonsolutions.ai/blog/cost-comparison-headless-cms-mid-sized-retailers/",
+          "domain": "zeonsolutions.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://weframetech.com/blog/headless-cms-cost-2026",
+          "domain": "weframetech.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.webiny.com/blog/headless-cms-tco-five-year-breakdown",
+          "domain": "webiny.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://softaims.com/blog/top-10-headless-cms-development-companies-usa",
+          "domain": "softaims.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://lynton.ai/library/headless-cms-comparison",
+          "domain": "lynton.ai",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://digdesigns.com/headless-cms-migration-cost-analysis-for-enterprise-organizations/",
+          "domain": "digdesigns.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-open-source",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:27.509Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.ossphere.dev/blog/best-open-source-headless-cms-in-2026",
+          "domain": "ossphere.dev",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://focusreactive.com/blog/compare-open-source-cms-in-2026/",
+          "domain": "focusreactive.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://directus.com/resources/best-headless-cms-in-2026",
+          "domain": "directus.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.brightspot.com/cms-architecture/headless-cms/compare-best-headless-cms-platforms",
+          "domain": "brightspot.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://naturaily.com/blog/best-headless-cms-you-may-not-have-heard-of",
+          "domain": "naturaily.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://faun.dev/toolbox/compare-open-source-headless-cms-tools/",
+          "domain": "faun.dev",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.webiny.com/blog/the-best-headless-cms-platforms-for-developers-in-2026",
+          "domain": "webiny.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://kontent.ai/blog/best-headless-cms-complete-buyers-guide/",
+          "domain": "kontent.ai",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.guideflow.com/blog/headless-cms-tools",
+          "domain": "guideflow.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.g2.com/best-headless-cms",
+          "domain": "learn.g2.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-for-ecommerce",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:27.712Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://prismic.io/blog/best-ecommerce-headless-cms",
+          "domain": "prismic.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://spreecommerce.org/headless-commerce-integrations/",
+          "domain": "spreecommerce.org",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://vendure.io/blog/top-5-headless-cms-for-ecommerce-in-2025-complete-guide",
+          "domain": "vendure.io",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.netguru.com/blog/top-headless-commerce-platforms",
+          "domain": "netguru.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pantheon.io/learning-center/headless/commerce-architecture",
+          "domain": "pantheon.io",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.represent.no/articles/headless-cms-e-commerce-platforms-which-is-best-for-you",
+          "domain": "represent.no",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://strapi.io/blog/headless-commerce-platforms",
+          "domain": "strapi.io",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.magnolia-cms.com/blog/headless-commerce-integrating-magnolia-and-headless-storefronts.html",
+          "domain": "magnolia-cms.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://docs.replo.app/commerce/headless",
+          "domain": "docs.replo.app",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.dxpscorecard.com/editorials/best-cms-for-commerce",
+          "domain": "dxpscorecard.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-localisation",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:29.778Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://designify.design/blog/headless-cms-localization",
+          "domain": "designify.design",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.contentstack.com/blog/strategy/best-enterprise-cms-platforms-for-advanced-global-localization",
+          "domain": "contentstack.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.dotcms.com/blog/the-best-headless-cms-for-translations-multiple-locales-and-languages",
+          "domain": "dotcms.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.eight25media.com/blog/hreflang-multilingual-architecture-headless-cms/",
+          "domain": "eight25media.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.agenticcms.com/best-headless-cms-for-localization-2026",
+          "domain": "agenticcms.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/best-cms-for-localization",
+          "domain": "hygraph.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.g2.com/best-headless-cms",
+          "domain": "learn.g2.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/use-cases/headless-cms-localization",
+          "domain": "hygraph.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://lokalise.com/blog/headless-cms-localization-tools/",
+          "domain": "lokalise.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://focusreactive.com/headless-cms-localization/",
+          "domain": "focusreactive.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-editor-experience",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:29.763Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://socialanimal.dev/blog/best-headless-cms-comparison-2026-sanity-vs-contentful-vs-storyblok/",
+          "domain": "socialanimal.dev",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://unifiedplatforms.com/blogs/aeo/best-headless-cms/",
+          "domain": "unifiedplatforms.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://prismic.io/blog/best-free-headless-cms",
+          "domain": "prismic.io",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://learn.g2.com/best-headless-cms",
+          "domain": "learn.g2.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.storyblok.com/mp/hygraph-alternative",
+          "domain": "storyblok.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.dotcms.com/blog/top-5-visual-headless-cms-editors",
+          "domain": "dotcms.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-for-marketers",
+          "domain": "prismic.io",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.byalkali.com/best/best-headless-cms/",
+          "domain": "byalkali.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.cosmicjs.com/blog/best-headless-cms-2026",
+          "domain": "cosmicjs.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://webflow.com/blog/best-headless-cms-platforms",
+          "domain": "webflow.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-migration",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:33.947Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://strapi.io/blog/how-to-migrate-from-traditional-to-headless-cms",
+          "domain": "strapi.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kontent.ai/blog/migrating-content-from-a-monolith-cms-to-a-headless-cms/",
+          "domain": "kontent.ai",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.contentful.com/blog/headless-cms-migration/",
+          "domain": "contentful.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.wix.com/blog/headless-cms-vs-traditional-cms",
+          "domain": "wix.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.skillnetinc.com/resources/blogs/navigating-the-transition-considerations-when-moving-from-traditional-to-headless-cms/",
+          "domain": "skillnetinc.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.storyblok.com/mp/cms-migration-guide",
+          "domain": "storyblok.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.wix.com/headless/cms",
+          "domain": "wix.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://quintagroup.com/blog/migrating-headless-cms",
+          "domain": "quintagroup.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://prepr.io/blog/making-the-switch-from-traditional-cms-to-a-headless-cms",
+          "domain": "prepr.io",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://agilitycms.com/blog/from-a-monolithic-cms-to-a-headless-cms-how-to-guide",
+          "domain": "agilitycms.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-visual-editing",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:31.759Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-with-visual-editing",
+          "domain": "prismic.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.contentstack.com/blog/all-about-headless/headless-cms-platforms-with-the-best-visual-editor-tools-for-marketers",
+          "domain": "contentstack.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.benormedia.com/blog/headless-cms-comparison",
+          "domain": "benormedia.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.laioutr.com/en/blog/headless-cms-visual-editing",
+          "domain": "laioutr.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-for-marketers",
+          "domain": "prismic.io",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://webflow.com/blog/best-headless-cms-platforms",
+          "domain": "webflow.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pantheon.io/learning-center/headless/best-cms",
+          "domain": "pantheon.io",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://fimo.ai/blog/best-headless-cms-visual-editing",
+          "domain": "fimo.ai",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.brightspot.com/cms-resources/cms-selection-guide/best-composable-cms-platforms",
+          "domain": "brightspot.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://vercel.com/i/headless-cms",
+          "domain": "vercel.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-small-team",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:32.351Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://prismic.io/blog/best-headless-cms-for-startups",
+          "domain": "prismic.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://kontent.ai/blog/best-headless-cms-complete-buyers-guide/",
+          "domain": "kontent.ai",
+          "position": 2,
+          "inAnswer": false
+        },
+        {
+          "url": "https://prismic.io/blog/best-free-headless-cms",
+          "domain": "prismic.io",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://thomasosayi.com/blog/headless-cms-for-small-business",
+          "domain": "thomasosayi.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.asappstudio.com/top-5-headless-cms-platforms-in-2026/",
+          "domain": "asappstudio.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.gitnexa.com/blogs/headless-cms-on-a-budget",
+          "domain": "gitnexa.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://webflow.com/blog/best-headless-cms-platforms",
+          "domain": "webflow.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://growthfolks.io/software/top-headless-cms-platforms/",
+          "domain": "growthfolks.io",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://colorwhistle.com/sanity-contentful-payload/",
+          "domain": "colorwhistle.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.luckymedia.dev/blog/a-strategic-comparison-of-headless-cms-options",
+          "domain": "luckymedia.dev",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-compliance",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:36.803Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://euvetted.com/category/headless-cms",
+          "domain": "euvetted.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sota.io/blog/prismic-eu-alternative-gdpr-cloud-act-headless-cms-2026",
+          "domain": "sota.io",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sota.io/blog/storyblok-eu-alternative-gdpr-cloud-act-headless-cms-2026",
+          "domain": "sota.io",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sota.io/blog/builder-io-eu-alternative-gdpr-cloud-act-visual-cms-2026",
+          "domain": "sota.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sota.io/blog/webflow-eu-alternative-gdpr-cloud-act-cms-2026",
+          "domain": "sota.io",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sota.io/blog/contentful-eu-alternative-gdpr-cloud-act-headless-cms-2026",
+          "domain": "sota.io",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://voie.fi/topic/content-infrastructure/headless-cms",
+          "domain": "voie.fi",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.vezadigital.com/post/best-headless-cms-for-b2b-saas",
+          "domain": "vezadigital.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.dxpscorecard.com/editorials/magnolia-alternatives",
+          "domain": "dxpscorecard.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.coremedia.com/content-management-system/gdpr-compliant-cms-hosted-in-europe-coremedia",
+          "domain": "coremedia.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "cms-composable",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:35.816Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.brightspot.com/cms-resources/cms-selection-guide/best-composable-cms-platforms",
+          "domain": "brightspot.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.thebcms.com/blog/mach-cms/",
+          "domain": "thebcms.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sengo.com/solutions/composable-dxp/",
+          "domain": "sengo.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.thebcms.com/blog/mach-cms.md",
+          "domain": "thebcms.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://sengo.com/resources/news/guides/composable-architecture-implementation/",
+          "domain": "sengo.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.linkedin.com/pulse/enterprise-digital-experience-platforms-architect-assessment-ks-qzshf",
+          "domain": "linkedin.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://docs.optimizely.com/graph/docs/composable-architecture",
+          "domain": "docs.optimizely.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hygraph.com/blog/mach-architecture",
+          "domain": "hygraph.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://strapi.io/blog/composable-dxp-vs-suite",
+          "domain": "strapi.io",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.gladly.ai/blog/composable-commerce-explained/",
+          "domain": "gladly.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "cms-vs-monolith",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:36.169Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://elementor.com/blog/headless-cms/",
+          "domain": "elementor.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://pantheon.io/learning-center/headless/cms-vs-wordpress",
+          "domain": "pantheon.io",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.devies.se/headless-cms-for-marketing-teams/",
+          "domain": "devies.se",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://figmatica.com/compare/headless-cms-vs-wordpress",
+          "domain": "figmatica.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://mountainairweb.com/blog/headless-wordpress-in-2026",
+          "domain": "mountainairweb.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.itl-inc.ca/en/blog/headless-cms-vs-wordpress",
+          "domain": "itl-inc.ca",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.hostinger.com/tutorials/headless-cms-vs-traditional-cms/",
+          "domain": "hostinger.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://groverwebdesign.com/marketing/headless-cms-vs-wordpress-business-websites/",
+          "domain": "groverwebdesign.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.advancedcustomfields.com/blog/headless-wordpress/",
+          "domain": "advancedcustomfields.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://strsdev.com/field-notes/headless-cms-for-marketing-teams",
+          "domain": "strsdev.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-best-overall",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:36.539Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://statlyst.com/best/best-ecommerce-platforms",
+          "domain": "statlyst.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.wix.com/blog/best-ecommerce-platforms",
+          "domain": "wix.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.skailama.com/blog/top-ecommerce-platforms",
+          "domain": "skailama.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://keenverdict.com/best/best-ecommerce-platforms",
+          "domain": "keenverdict.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://readdy.ai/blog/best-ecommerce-platforms",
+          "domain": "readdy.ai",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://saascritique.com/best/ecommerce-platforms/",
+          "domain": "saascritique.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://news.ssbcrack.com/best-ecommerce-platforms/",
+          "domain": "news.ssbcrack.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopify.com/blog/best-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.crazyegg.com/blog/best-ecommerce-platforms/",
+          "domain": "crazyegg.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.guideflow.com/blog/best-ecommerce-platforms",
+          "domain": "guideflow.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-enterprise",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:39.105Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://endertech.com/blog/ecommerce-platforms-ranked-by-catalog-scalability",
+          "domain": "endertech.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.sparklayer.io/best-enterprise-ecommerce-platforms/",
+          "domain": "sparklayer.io",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/ca/enterprise/blog/top-enterprise-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.elasticpath.com/blog/7-best-multi-store-ecommerce-platforms",
+          "domain": "elasticpath.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/b2b-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.edesk.com/blog/best-enterprise-ecommerce-platforms/",
+          "domain": "edesk.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://wezom.com/blog/best-enterprise-ecommerce-platforms",
+          "domain": "wezom.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://learn.g2.com/best-ecommerce-platforms",
+          "domain": "learn.g2.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.swell.is/content/best-enterprise-ecommerce-platforms",
+          "domain": "swell.is",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/enterprise-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-headless",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:39.350Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.elasticpath.com/blog/headless-commerce-platforms",
+          "domain": "elasticpath.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ecomm.design/best-headless-ecommerce-platforms/",
+          "domain": "ecomm.design",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.wix.com/blog/best-headless-commerce-platform",
+          "domain": "wix.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://vendure.io/blog/best-headless-commerce-platforms",
+          "domain": "vendure.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.contentful.com/blog/headless-commerce-platforms/",
+          "domain": "contentful.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://yournextstore.com/blog/best-headless-commerce-platforms",
+          "domain": "yournextstore.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.swell.is/content/best-headless-commerce-platforms",
+          "domain": "swell.is",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.99minds.io/blog/headless-commerce/",
+          "domain": "99minds.io",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://cozycommerce.dev/blog/headless-commerce-platforms",
+          "domain": "cozycommerce.dev",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.netsolutions.com/insights/headless-commerce-platforms/",
+          "domain": "netsolutions.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-shopify-alternatives",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:41.575Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.g2.com/products/shopify-plus/competitors/alternatives",
+          "domain": "g2.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://litextension.com/blog/shopify-plus-competitors/",
+          "domain": "litextension.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://omnislice.com/blog/shopify-plus-alternatives-2026",
+          "domain": "omnislice.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/shopify-plus-alternatives",
+          "domain": "shopify.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://colabcontent.com/vs/shopify-plus-alternatives/",
+          "domain": "colabcontent.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.mtrix.io/alternatives/shopify-plus",
+          "domain": "mtrix.io",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://litextension.com/blog/shopify-plus-reviews/",
+          "domain": "litextension.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.printful.com/blog/shopify-plus-alternatives",
+          "domain": "printful.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shadowdigital.cc/resources/shopify-plus-alternatives",
+          "domain": "shadowdigital.cc",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://costbench.com/software/enterprise-ecommerce/shopify-plus/alternatives/",
+          "domain": "costbench.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-b2b",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:41.523Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.shopify.com/enterprise/blog/b2b-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/wholesale-software",
+          "domain": "shopify.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://wholesalesuiteplugin.com/b2b-ecommerce-platform-comparison/",
+          "domain": "wholesalesuiteplugin.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.sparklayer.io/best-b2b-ecommerce-platform-for-wholesalers/",
+          "domain": "sparklayer.io",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/enterprise-b2b-ecommerce-platforms/",
+          "domain": "oroinc.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/b2b-ecommerce-platform-for-suppliers/",
+          "domain": "oroinc.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.elasticpath.com/blog/best-ecommerce-platform-for-wholesale",
+          "domain": "elasticpath.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/best-b2b-ecommerce-platform-for-wholesale/",
+          "domain": "oroinc.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/best-b2b-ecommerce-platform/",
+          "domain": "oroinc.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.edesk.com/blog/b2b-ecommerce-platform/",
+          "domain": "edesk.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-replatform",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:45.178Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.shopify.com/enterprise/blog/ecommerce-replatforming-guide",
+          "domain": "shopify.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.salesforce.com/commerce/replatforming-guide/",
+          "domain": "salesforce.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.salesforce.com/ap/commerce/replatforming-guide/",
+          "domain": "salesforce.com",
+          "position": 3,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-magento-migration",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:43.211Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.shopify.com/enterprise/blog/shopify-plus-migration",
+          "domain": "shopify.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/adobe-commerce-migration/",
+          "domain": "oroinc.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://hubxpert.com/hubspot-migration/magento",
+          "domain": "hubxpert.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://shopexperts.com/help/magento-to-shopify-migration",
+          "domain": "shopexperts.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.tinsoldier.co.nz/is-it-time-to-modernise-or-move-on-from-magento/",
+          "domain": "tinsoldier.co.nz",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.sdg.la/magento-to-shopify-migration/",
+          "domain": "sdg.la",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://seeed.us/magento-migration",
+          "domain": "seeed.us",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shadowdigital.cc/resources/magento-migration-guide",
+          "domain": "shadowdigital.cc",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/compare/shopify-vs-adobe",
+          "domain": "shopify.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://ecommercepartners.com/platform-migrations/magento-to-shopify/",
+          "domain": "ecommercepartners.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-cost",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:48.638Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://taylorsicard.com/blog/shopify-plus-enterprise-tco-2026",
+          "domain": "taylorsicard.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://virtocommerce.com/assets-download/files/total-cost-of-ownership-TCO-virto-commerce.pdf",
+          "domain": "virtocommerce.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.elasticpath.com/blog/best-enterprise-ecommerce-platforms",
+          "domain": "elasticpath.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.repspark.com/the-right-wholesale-ecommerce-platform-for-enterprise-repspark",
+          "domain": "repspark.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/ecommerce-total-cost-of-ownership",
+          "domain": "shopify.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://oroinc.com/b2b-ecommerce/blog/ecommerce-total-cost-of-ownership/",
+          "domain": "oroinc.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.atwix.com/b2b-ecommerce/best-b2b-ecommerce-platforms/",
+          "domain": "atwix.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.netsuite.com/portal/assets/pdf/ebook-tco-ecommerce-solutions.pdf",
+          "domain": "netsuite.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://virtocommerce.com/blog/b2b-ecommerce-cost-tco",
+          "domain": "virtocommerce.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.logicommerce.com/blog/total-cost-of-ownership/",
+          "domain": "logicommerce.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-composable",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:45.969Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://whq.co/when-composable-commerce-is-worth-it/",
+          "domain": "whq.co",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/composable-commerce-platform",
+          "domain": "shopify.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.gladly.ai/blog/composable-commerce-explained/",
+          "domain": "gladly.ai",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/enterprise/blog/composable-commerce-vs-headless",
+          "domain": "shopify.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ecomm.design/what-is-composable-commerce/",
+          "domain": "ecomm.design",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopware.com/en/news/composable-commerce/",
+          "domain": "shopware.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://zoolatech.com/blog/composable-commerce/",
+          "domain": "zoolatech.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.linkedin.com/pulse/composable-commerce-worth-2026-bevy-commerce-javhc",
+          "domain": "linkedin.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.contentstack.com/blog/composable/composable-commerce-the-role-of-composable-dxp-in-e-commerce-growth",
+          "domain": "contentstack.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://commercetools.com/blog/4-ways-composable-commerce-outperforms-monolith-platforms",
+          "domain": "commercetools.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-eu",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:48.248Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://cloudcart.com/en/blog/best-ecommerce-platform-europe",
+          "domain": "cloudcart.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.hostinger.com/tutorials/best-ecommerce-platforms?bidkw",
+          "domain": "hostinger.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.bluenoseanalytics.com/blog/best-ecommerce-platform-worldwide/",
+          "domain": "bluenoseanalytics.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://change-sourcing.com/best-vendors-for-selling-in-europe/",
+          "domain": "change-sourcing.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.elasticpath.com/blog/7-best-multi-store-ecommerce-platforms",
+          "domain": "elasticpath.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://qualimero.com/en/blog/ecommerce-platform-comparison",
+          "domain": "qualimero.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.hostinger.com/tutorials/best-ecommerce-platforms/",
+          "domain": "hostinger.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://europeanstack.com/best/best-eu-ecommerce-platforms",
+          "domain": "europeanstack.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://stuartkerrs.com/best-ecommerce-cms/",
+          "domain": "stuartkerrs.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopware.com/en/news/ecommerce-software-comparison/",
+          "domain": "shopware.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-marketplace",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:49.491Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://virtocommerce.com/blog/best-multi-vendor-marketplace-platforms",
+          "domain": "virtocommerce.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.shopify.com/blog/multi-vendor-ecommerce-platform",
+          "domain": "shopify.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://creativethemes.com/blocksy/blog/10-best-multi-vendor-ecommerce-platforms/",
+          "domain": "creativethemes.com",
+          "position": 3,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.cs-cart.com/blog/best-multi-vendor-marketplace-platform-softwares/",
+          "domain": "cs-cart.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://storeengine.pro/multivendor-ecommerce-platforms-compared/",
+          "domain": "storeengine.pro",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://bagisto.com/en/10-best-multi-vendor-marketplace-platforms/",
+          "domain": "bagisto.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://wbcomdesigns.com/multi-vendor-ecommerce-platforms/",
+          "domain": "wbcomdesigns.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.yo-kart.com/blog/top-multivendor-marketplace-platforms/",
+          "domain": "yo-kart.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://getcarro.com/blog/best-multi-vendor-marketplace-platform",
+          "domain": "getcarro.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.yo-kart.com/blog/top-multi-vendor-ecommerce-marketplace-platforms/",
+          "domain": "yo-kart.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-subscriptions",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:49.049Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.subbly.co/blog/best-subscription-ecommerce-platforms/",
+          "domain": "subbly.co",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ecomm.design/best-ecommerce-platforms-for-subscriptions/",
+          "domain": "ecomm.design",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.swell.is/content/best-subscription-ecommerce-platforms",
+          "domain": "swell.is",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.afcommerce.com/ecommerce-platforms/best-for-subscriptions.php",
+          "domain": "afcommerce.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://rankite.com/blog/best-ecommerce-platform-for-subscriptions",
+          "domain": "rankite.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ecommerce-platforms.com/articles/best-subscription-ecommerce-platforms",
+          "domain": "ecommerce-platforms.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.itserva.com/blog/best-ecommerce-subscription-platforms/",
+          "domain": "itserva.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://crystallize.com/blog/subscription-ecommerce-platforms",
+          "domain": "crystallize.com",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://sandbox.whop.com/blog/ecommerce-platforms-subscription/",
+          "domain": "sandbox.whop.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://airankchecker.net/blog/best-ecommerce-platform-subscriptions-b2b-wholesale/",
+          "domain": "airankchecker.net",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-open-source",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:50.938Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://appsgit.com/best/open-source-ecommerce-platforms",
+          "domain": "appsgit.com",
+          "position": 1,
+          "inAnswer": false
+        },
+        {
+          "url": "https://medusajs.com/kb/migrations-and-platforms/open-source-ecommerce-platforms.md",
+          "domain": "medusajs.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://bagisto.com/en/open-source-ecommerce-github/",
+          "domain": "bagisto.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://saascritique.com/best/open-source-ecommerce-platforms/",
+          "domain": "saascritique.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ossalt.com/guides/best-open-source-ecommerce-platforms-2026",
+          "domain": "ossalt.com",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.opensourcegroups.com/open-source-ecommerce/best-open-source-ecommerce.php",
+          "domain": "opensourcegroups.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://woocommerce.com/posts/open-source-ecommerce/",
+          "domain": "woocommerce.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://opensourceprojects.cc/blog/best-open-source-ecommerce-platform",
+          "domain": "opensourceprojects.cc",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://medusajs.com/kb/migrations-and-platforms/open-source-ecommerce-platforms",
+          "domain": "medusajs.com",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.opencart.com/blog/best-open-source-ecommerce-platforms",
+          "domain": "opencart.com",
+          "position": 10,
+          "inAnswer": true
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-agentic",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:52.303Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://aissist.io/insights/best-agentic-commerce-platforms",
+          "domain": "aissist.io",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://constructor.com/blog/best-agentic-commerce-platforms",
+          "domain": "constructor.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://getcarro.com/blog/best-agentic-commerce-platforms",
+          "domain": "getcarro.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.atwix.com/ecommerce/what-is-agentic-commerce/",
+          "domain": "atwix.com",
+          "position": 4,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.swell.is/content/best-agentic-commerce-platforms",
+          "domain": "swell.is",
+          "position": 5,
+          "inAnswer": true
+        },
+        {
+          "url": "https://meetanshi.com/blog/best-agentic-commerce-platforms/",
+          "domain": "meetanshi.com",
+          "position": 6,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.searchenginejournal.com/selling-to-ai-the-complete-guide-to-agentic-commerce/570452/",
+          "domain": "searchenginejournal.com",
+          "position": 7,
+          "inAnswer": true
+        },
+        {
+          "url": "https://ecomm.design/best-agentic-ai-platforms-for-ecommerce/",
+          "domain": "ecomm.design",
+          "position": 8,
+          "inAnswer": true
+        },
+        {
+          "url": "https://alhena.ai/blog/agentic-storefronts-are-here-what-ecommerce-brands-need-to-know/",
+          "domain": "alhena.ai",
+          "position": 9,
+          "inAnswer": true
+        },
+        {
+          "url": "https://gominimal.ai/blog/agentic-commerce-ai-agents-ecommerce",
+          "domain": "gominimal.ai",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    },
+    {
+      "queryId": "ecom-small-business",
+      "engineId": "perplexity-sonar",
+      "model": "sonar",
+      "measuredAt": "2026-12-07T13:31:51.405Z",
+      "status": "ok",
+      "referenceMarkersDetected": true,
+      "citations": [
+        {
+          "url": "https://www.shopify.com/blog/best-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 1,
+          "inAnswer": true
+        },
+        {
+          "url": "https://fitsmallbusiness.com/best-ecommerce-platform-comparison/",
+          "domain": "fitsmallbusiness.com",
+          "position": 2,
+          "inAnswer": true
+        },
+        {
+          "url": "https://stripe.com/resources/more/ecommerce-platforms-for-small-businesses-a-guide-to-get-started",
+          "domain": "stripe.com",
+          "position": 3,
+          "inAnswer": true
+        },
+        {
+          "url": "https://www.mrpeasy.com/blog/best-ecommerce-platforms/",
+          "domain": "mrpeasy.com",
+          "position": 4,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.hostinger.com/tutorials/best-ecommerce-platforms/",
+          "domain": "hostinger.com",
+          "position": 5,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopify.com/ae/blog/best-ecommerce-platform-small-business",
+          "domain": "shopify.com",
+          "position": 6,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.shopify.com/il/blog/best-ecommerce-platforms",
+          "domain": "shopify.com",
+          "position": 7,
+          "inAnswer": false
+        },
+        {
+          "url": "https://sellfy.com/blog/best-ecommerce-platform-small-business/",
+          "domain": "sellfy.com",
+          "position": 8,
+          "inAnswer": false
+        },
+        {
+          "url": "https://www.forbes.com/advisor/business/software/best-ecommerce-platform/",
+          "domain": "forbes.com",
+          "position": 9,
+          "inAnswer": false
+        },
+        {
+          "url": "https://technologyadvice.com/blog/sales/best-ecommerce-platforms/",
+          "domain": "technologyadvice.com",
+          "position": 10,
+          "inAnswer": false
+        }
+      ]
+    }
+  ],
+  "partial": false
+}
